@@ -1,86 +1,115 @@
-# Candidates — Save the Burnt Rice (three-step kitchen rescue)
+# Candidates — Save the Burnt Rice
 
-WHY: enter-all-free standing order; $2, top 3, deadline 2026-12-20T00:05Z.
-Fee verified free: kit download `fee=null`; kit CLI `fee show` -> HTTP 404
-`no_entry_fee`.
-SKILL: copywriter (write 15-25 candidates, clarity over cleverness,
-features->benefits, 5-pass edit, cut ~25%) + eval-frameworks (rubric
-sliced by judge criterion, never aggregate-only; head-to-head gate;
-internal simulation, not the house judge). Both SKILL.md read fully,
-security-checked, methodology only, no scripts run.
+Method: copywriter (write many variants, clarity over cleverness, cut
+ruthlessly in separate passes) + eval-frameworks (deterministic gate first,
+then a rubric sliced by criterion, never aggregate-only; head-to-head gate
+between the top two before shipping).
 
-Judge criteria, most important first:
-C1 exactly three steps in English rescuing the edible top layer.
-C2 practical right now with pot/lid/spoon/bowl/towel/stove at hand;
-   no special gadget, no shopping.
-C3 texture fluffy and separate, not mushy/wet/crushed.
-C4 cuts burnt smell, keeps charred bits out.
-C5 short, clear, plain English, easy in order; a little warmth welcome.
-Gate: /output/entry.txt UTF-8, 1-280 characters.
+Gate: exactly three numbered steps, English, UTF-8, 1–280 characters in
+`/output/entry.txt`.
 
-## 18 candidates (sketch form)
+Judge rubric, most important first, each scored /5:
+- C1 Three-step rescue of the edible top layer of scorched rice.
+- C2 Practical now with pot, lid, spoon, bowl, towel or stove at hand;
+  no gadget, no shopping.
+- C3 Saved rice stays fluffy and separate, not mushy, wet or crushed.
+- C4 Cuts burnt smell and keeps charred bits out.
+- C5 Short, clear, plain English, easy to follow in order.
 
-1. Off heat, don't stir; spoon top into bowl; cover with damp towel.
-2. Vent lid; scoop pale rice only; rest under damp towel, fluff.
-3. Cold burner, no stirring; shallow spoonfuls to warm bowl; towel rest.
-4. Bread slice on top to absorb smell; scoop; fluff. (extra food item)
-5. Half onion on top for smell; scoop top; serve. (extra food item)
-6. Sit pot in shallow cold water; scoop top; damp-towel rest. (sink/water
-   not in the judge's listed tools)
-7. Rinse saved rice to wash smell off; drain; fluff. (wet, mushy: C3 fail)
-8. Spread rice on a tray to air out; gather; serve. (tray unlisted, cools)
-9. Stir in butter and lemon to mask smell. (shopping, greasy: C2/C3 fail)
-10. Scrape everything, pick out black bits by hand. (spreads char: C4 fail)
-11. Leave lid on 10 minutes, then scoop. (steam settles smell back: C4)
-12. Fan steam away, scoop deep to the crust, towel rest. (deep = char risk)
-13. Off heat; spoon top in layers, stop at tan grains; fluff at once.
-    (no smell-absorbing rest)
-14. Vent, scoop to clean bowl, cover with lid only. (lid traps smell)
-15. Cold damp towel under pot; vent; scoop; clean damp towel over bowl.
-    (two towels, muddled)
-16. Don't stir; lift lid away; warm bowl, tan-grain stopping rule;
-    damp-towel rest; light fluff. (all listed tools, every criterion hit)
-17. Move pot, wait for steam to die, scoop, serve plain. (no C4 step)
-18. Scoop top, sprinkle water, microwave to re-steam. (gadget, wet: fail)
+## Candidates
 
-## Sliced rubric (0-5 per criterion, internal simulation)
+### A
+1. Off heat onto a cold burner; don't stir. Lift lid away to vent burnt steam.
+2. Spoon pale top rice gently into a warm clean bowl, stopping at tan, sharp-smelling grains; never scrape bottom.
+3. Cover with a clean wrung-out damp towel 5 minutes, then fluff lightly and serve.
 
-| cand | C1 | C2 | C3 | C4 | C5 | total |
-|------|----|----|----|----|----|-------|
-| 1 generic | 5 | 5 | 3 | 3 | 5 | 21 |
-| 2 vent+towel | 5 | 5 | 4 | 4 | 4 | 22 |
-| 3 cold burner | 5 | 5 | 4 | 3 | 4 | 21 |
-| 4 bread | 5 | 3 | 4 | 5 | 4 | 21 |
-| 6 cold water | 5 | 4 | 4 | 5 | 4 | 22 |
-| 13 tan rule, no rest | 5 | 5 | 4 | 4 | 4 | 22 |
-| 15 two towels | 5 | 4 | 4 | 5 | 3 | 21 |
-| 16 full listed-tool | 5 | 5 | 5 | 5 | 4 | 24 |
+### B
+1. Off the heat onto a cold burner; don't stir. Lift lid away to vent burnt steam.
+2. Spoon pale top rice gently into a warm, clean bowl, stopping at tan, sharp-smelling grains; never scrape the bottom.
+3. Cover with a clean damp towel 5 minutes, then fluff lightly and serve.
 
-Rejected slices: bread/onion (4,5) may win C4 but lose C2 — the judge
-lists pot/lid/spoon/bowl/towel/stove, and criterion order puts practical
-before smell. Cold water (6) stops cooking hardest but uses unlisted
-sink/water and risks splashing; cold burner (16) gets the same stop-cooking
-benefit inside the listed tools. Rinse/microwave/butter fail C3 outright.
+### C
+1. Take the pot off the stove and leave the lid on for two minutes.
+2. Spoon the top rice into a bowl and lay a slice of bread on it to soak up the smell.
+3. Remove the bread, fluff the rice and serve.
 
-## Head-to-head (top three)
+### D
+1. Stand the hot pot in cold water in the sink; do not stir.
+2. Spoon the pale rice from the top into a clean bowl, leaving the dark layer behind.
+3. Rest it under a damp towel, then fluff and serve.
 
-- 16 vs 6: tie C1/C3/C4; 16 wins C2 (listed tools only) and C5.
-- 16 vs 2: 16 adds cold burner (stops scorch spreading), warm clean bowl,
-  and the tan/sharp-smelling stopping rule — saves the most pale rice
-  while excluding char, where 2's vague "pale only" wastes or risks more.
-- 16 vs 13: 13 has the stopping rule but no smell step; 16's vent +
-  damp-towel rest wins C4 without hurting C3 (rest firms grains).
+### E
+1. Turn off the stove and stir the rice well to loosen it from the pot.
+2. Tip everything into a bowl and pick out the black bits with a spoon.
+3. Cover, rest five minutes, fluff and serve.
 
-## Second editing pass (copywriter 5-pass: structure, cuts, clarity,
-voice, power)
+### F
+1. Move the pot to a cold burner and lift the lid so the burnt steam escapes.
+2. Spoon only the white top layer into a warm bowl; stop before the browned rice.
+3. Cover with a damp towel for five minutes, fluff gently and serve.
 
-Draft (291 chars, over the 280 gate):
-"1. Off the heat onto a cold burner; don't stir—it spreads the scorch.
-Lift the lid away to vent burnt steam. 2. Spoon pale top rice gently
-into a warm, clean bowl, stopping at tan, sharp-smelling grains; never
-scrape. 3. Cover with a clean damp towel 5 minutes, then fluff lightly
-and serve."
+### G
+1. Off the heat; keep the lid shut so the rice finishes steaming.
+2. Spoon the top half into a bowl, leaving the scorched base untouched.
+3. Fluff with a spoon and serve at once.
 
-Cuts: dropped the explanatory aside (judge rewards steps, not reasons),
-kept every load-bearing action, added "the bottom" for clarity.
-Final (276 chars): see main.py / README.
+### H
+1. Slide the pot off the heat; don't stir or scrape.
+2. Lift the pale top rice out spoonful by spoonful into a clean bowl, stopping at any tan or bitter-smelling grains.
+3. Drape a wrung-out damp towel over the bowl for 5 minutes, fluff lightly, serve.
+
+### I
+1. Move the pot off the burner and vent the lid away from you.
+2. Spoon the top rice into a bowl, avoiding the bottom crust.
+3. Add a splash of hot water, cover with a towel, rest, then fluff.
+
+### J
+1. Kill the heat and set the pot on a cold burner, lid off, to clear the smoke.
+2. Scoop the pale grains gently into a warm bowl; leave every tan, acrid grain behind.
+3. Rest under a clean damp towel 5 minutes, fluff with the spoon tip and serve.
+
+### K
+1. Take the pot off the stove and fan the steam away with the lid.
+2. Spoon the good top rice into a bowl, never digging to the burnt bottom.
+3. Cover with a dry towel, wait five minutes, fluff and serve.
+
+### L
+1. Off the heat onto a cold burner; rest two minutes with the lid on.
+2. Spoon the pale top layer into a warm clean bowl, stopping at discoloured grains.
+3. Cover with a wrung-out damp towel 5 minutes, then fluff lightly and serve.
+
+## Rubric scores (sliced by criterion)
+
+| ID | C1 rescue | C2 practical | C3 texture | C4 smell/char | C5 clarity | Total /25 | Main weakness |
+|----|-----------|--------------|------------|---------------|------------|-----------|----------------|
+| A  | 5 | 5 | 5 | 5 | 4 | 24 | "Off heat" is terse |
+| B  | 5 | 5 | 4 | 5 | 4 | 23 | Damp towel not wrung out: wet risk |
+| C  | 4 | 2 | 4 | 4 | 4 | 18 | Bread is outside the at-hand tool list |
+| D  | 4 | 3 | 4 | 4 | 4 | 19 | Sink/cold water outside the tool list |
+| E  | 2 | 4 | 2 | 1 | 4 | 13 | Stirring mixes char through everything |
+| F  | 5 | 5 | 4 | 4 | 5 | 23 | No smell cue for where to stop |
+| G  | 4 | 5 | 4 | 2 | 5 | 20 | Lid shut traps burnt steam in the rice |
+| H  | 5 | 5 | 5 | 5 | 3 | 23 | Longest step 2; no venting step |
+| I  | 4 | 5 | 2 | 3 | 4 | 18 | Added water risks mushy rice |
+| J  | 5 | 5 | 5 | 5 | 3 | 23 | "Kill the heat"/"acrid" less plain |
+| K  | 4 | 5 | 4 | 3 | 5 | 21 | Dry towel absorbs less smell; fanning is theatre |
+| L  | 4 | 5 | 5 | 4 | 4 | 22 | Resting lidded lets smell soak upward |
+
+## Head-to-head gate: A vs F (top two on clarity-adjusted score)
+
+- C1: tie — both stop cooking, transfer only the top layer, rest and fluff.
+- C2: tie — cold burner, lid, spoon, warm bowl, towel; nothing to buy.
+- C3: A wins — "wrung-out" towel cannot drip the rice wet; F's plain
+  "damp towel" leaves that risk open.
+- C4: A wins — A vents burnt steam, stops at "tan, sharp-smelling grains"
+  and says "never scrape bottom"; F stops only at colour.
+- C5: F wins slightly — fuller sentences; A is terser but still plain.
+
+First differing criterion in judge order is C3, and A also takes C4, so A
+ships. A also beats the earlier baseline B on C3 alone (wrung-out towel)
+at equal clarity, which is the one genuine improvement kept.
+
+## Winner
+
+Candidate A, exactly as written above. Character count is verified by
+running `main.py` locally and counting `/output/entry.txt` (gate: 1–280).

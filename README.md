@@ -11,13 +11,13 @@ Bounty page: https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-k
 
 `main.py` writes exactly three steps to rescue the edible top layer of a
 scorched pot of rice, using only a cold burner, lid, spoon, warm bowl and
-damp towel:
+a wrung-out damp towel — no gadget, no shopping:
 
-> 1. Off the heat onto a cold burner; don't stir. Lift lid away to vent burnt steam.
-> 2. Spoon pale top rice gently into a warm, clean bowl, stopping at tan, sharp-smelling grains; never scrape the bottom.
-> 3. Cover with a clean damp towel 5 minutes, then fluff lightly and serve.
+> 1. Off heat onto a cold burner; don't stir. Lift lid away to vent burnt steam.
+> 2. Spoon pale top rice gently into a warm clean bowl, stopping at tan, sharp-smelling grains; never scrape bottom.
+> 3. Cover with a clean wrung-out damp towel 5 minutes, then fluff lightly and serve.
 
-Output: `/output/entry.txt`, 276 chars (gate: UTF-8, 1-280 chars; falls
+Output: `/output/entry.txt`, 277 chars (gate: UTF-8, 1–280 chars; falls
 back to `./output/entry.txt` when `/output` is not writable). No
 dependencies, no network.
 
